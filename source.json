@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "dockerhub-description",
-  "version": "",
-  "url": "https://github.com/peter-evans/dockerhub-description"
+  "version": "v5.0.1",
+  "commit_sha": "19aa72802ae6730a0c3106ae5a7927a91d2177d4",
+  "url": "https://github.com/peter-evans/dockerhub-description",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/dockerhub-description/v5.0.1/sha256-4be231e25ca7842ead117df06ebd4f66a4ed06a5acbe61b7bb2c489388f2c778.tar.gz",
+    "sha256": "4be231e25ca7842ead117df06ebd4f66a4ed06a5acbe61b7bb2c489388f2c778",
+    "size_bytes": 32400
+  }
 }
